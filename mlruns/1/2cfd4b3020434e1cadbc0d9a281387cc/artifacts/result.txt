@@ -1,4 +1,0 @@
-MLOps Lab 1 Experiment
-Learning Rate: 0.01
-Epochs: 10
-Accuracy: 0.92
